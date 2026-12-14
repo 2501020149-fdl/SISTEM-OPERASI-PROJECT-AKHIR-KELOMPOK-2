@@ -1,0 +1,4 @@
+config/resmon.conf
+__pycache__/
+*.py[cod]
+.venv/
