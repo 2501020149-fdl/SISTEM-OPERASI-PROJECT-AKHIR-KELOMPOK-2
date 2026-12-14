@@ -1,0 +1,13 @@
+[Unit]
+Description=Resource Monitoring Daemon (resmon)
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 -u /usr/local/bin/resmon.py
+ExecReload=/bin/kill -HUP $MAINPID
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
