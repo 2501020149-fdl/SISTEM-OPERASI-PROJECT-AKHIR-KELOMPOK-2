@@ -1,0 +1,16 @@
+[monitoring]
+interval = 5
+disk_path = /
+
+[threshold]
+cpu_threshold = 85.0
+ram_threshold = 85.0
+disk_threshold = 90.0
+
+[alert]
+alert_cooldown = 300
+
+[telegram]
+telegram_enabled = false
+bot_token =
+chat_id =
